@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite the corresponding Zenodo record."
+authors:
+  - family-names: Wells
+    given-names: A. R.
+title: "The Compact Fiber as the Canonical Admissibility Structure for Discrete Scalar Motion"
+version: "1.0.0"
+date-released: 2026-04-04
+repository-code: "https://github.com/arwells-research/compact-fiber-admissibility"
+license: CC-BY-4.0
+preferred-citation:
+  type: article
+  authors:
+    - family-names: Wells
+      given-names: A. R.
+  title: "The Compact Fiber as the Canonical Admissibility Structure for Discrete Scalar Motion: A Necessity Result for the Reciprocal System"
+  year: 2026
+  publisher: Zenodo
+  doi: 10.5281/zenodo.19423877
+  

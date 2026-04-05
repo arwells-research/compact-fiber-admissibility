@@ -1,0 +1,1056 @@
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{mathtools}
+\usepackage{enumitem}
+\usepackage{booktabs}
+\usepackage{tikz}
+\usepackage{authblk}
+\usepackage{hyperref}
+\usepackage[margin=1in]{geometry}
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{remark}[theorem]{Remark}
+
+\title{The Compact Fiber as the Canonical Admissibility Structure\\
+for Discrete Scalar Motion\\[6pt]
+\large A Necessity Result for the Reciprocal System}
+
+\author{A.\ R.\ Wells}
+\affil{Dual-Frame Research Group}
+
+\date{\today}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Starting from five postulates of discrete scalar motion (P1--P5), one rotational axiom (A5), and one datum-neutrality principle (P5$'$), we prove that the canonical compact admissibility structure for the stable local material-closure regime is a degree-2 covered fiber $F \cong \mathbb{Z}/4\mathbb{Z} \times \mathbb{Z}/4\mathbb{Z} \times \mathbb{Z}/8\mathbb{Z}$ with $|F| = 128$. The construction proceeds through four stages: a canonical primary magnetic 4-cycle from primitive rotational adjacency; a connected electric 8-cycle forming a degree-2 cover, selected uniquely by covering compatibility from a finite enumeration; an independent conjugate magnetic 4-cycle forced by the datum-neutrality principle; and a unique covering channel. We establish that Larson's displacement triple $(a, b, c)$ is faithfully represented by the fiber coordinates, and derive normalized transport and readout classification as structural consequences. All downstream atomic and quantum applications are deferred to companion papers; this paper establishes only the foundational compact structure.
+\end{abstract}
+
+\tableofcontents
+\newpage
+
+% ====================================================================
+\section{Introduction}
+\label{sec:intro}
+% ====================================================================
+
+\subsection{Aim}
+
+This paper addresses a foundational question prior to atomic or quantum applications: what compact admissibility structure is forced by discrete scalar motion, three scalar dimensions, vibrational occupation, shared datum, datum neutrality, and rotational closure? We show that the first canonical compact answer is a degree-2 covered fiber with sector form $\mathbb{Z}/4 \times \mathbb{Z}/4 \times \mathbb{Z}/8$---meaning the 8-state electric sector forms a 2-to-1 cover over the 4-state primary magnetic cycle, while a second independent magnetic 4-cycle completes the restoration structure---and we establish the transport and readout structures that later make atomic theory possible. The aim here is not explanatory range but structural necessity.
+
+In brief: the construction yields two independent 4-state magnetic cycles, one 8-state electric cycle that covers the first magnetic cycle twice (in opposite directions, one per vibrational phase), and a total fiber of $4 \times 4 \times 8 = 128$ admissible states. The present necessity result applies to the regime of stable local material closure---the regime in which persistent matter-like rotational combinations exist. Earlier scalar-motion regimes, including radiation-like or pre-material organization (simple harmonic motion, photons, sub-atomic particles), may be governed by simpler admissibility structures and are not claimed to instantiate the full compact fiber in the same way.
+
+We do not assume or import: the Coulomb potential, Hilbert space, shell structure, the Aufbau principle, Slater screening rules, tensor-product state spaces, or wave-function collapse. The purpose is to derive the first compelled compact structure from the postulates. The paper's only substantive strengthening beyond Larson's base postulates (P1--P5, A5) \cite{Larson1979} is a datum-neutrality principle (P5$'$) that extends the shared datum from a positional reference to a structural one; this principle is needed for the second magnetic sector and is stated explicitly in \S\ref{sec:primitives}.
+
+The conditional structure is this: with P5$'$, the full compact fiber $\mathbb{Z}/4 \times \mathbb{Z}/4 \times \mathbb{Z}/8$ is forced. Without P5$'$, the theory does not force the second magnetic sector and stops at the smaller structure $\mathbb{Z}/4 \times \mathbb{Z}/8$ (capacity~32). All results in this paper that depend on the second magnetic sector are therefore conditional on P5$'$; results that do not (the primary magnetic cycle, the electric sector, the covering map) hold from P1--P5 and A5 alone. Downstream atomic and quantum consequences are licensed by this paper's foundations but are not developed here; they belong to companion papers.
+
+\subsection{Why this paper is needed}
+
+The broader research program proposes a compact fiber, transport metric, and downstream effective structures including atomic observables, a spectroscopic bridge to the hydrogen spectrum, and an effective quantum-mechanical representation. But the program's own status audit identifies several central links that remain formalization tasks rather than closed theorems:
+
+\begin{itemize}
+\item the independence of the second magnetic sector from the first,
+\item the formal coordinate-identification lemmas connecting Larson's displacement triple $(a, b, c)$ to the fiber coordinates,
+\item the uniqueness (not merely existence) of the covering channel $\pi$.
+\end{itemize}
+
+Downstream claims in companion papers---projection, Born-rule, and Bell-correlation results---depend explicitly on these foundational items. This paper aims to close them.
+
+\subsection{Scope boundary}
+
+The following topics are excluded from this paper and deferred to companion work:
+
+\begin{itemize}
+\item the Kustaanheimo--Stiefel coordinate bridge and hydrogen spectrum,
+\item the quantum-defect law,
+\item the Born rule and effective Hilbert-space representation,
+\item Bell correlations and the Tsirelson bound,
+\item gravitation and the coordinate-time mechanism,
+\item derived constants and the natural unit system,
+\item full atomic screening applications (58-pair empirical tests).
+\end{itemize}
+
+% ====================================================================
+\section{Primitive Ontology and Admissibility Language}
+\label{sec:primitives}
+% ====================================================================
+
+\subsection{Primitive objects}
+
+\begin{definition}[Unit displacement]
+\label{def:unit-displacement}
+A \emph{unit displacement} is the smallest departure from the natural datum in one scalar dimension. It is indivisible (P1). A displacement has a \emph{dimension} $d \in \{1, 2, 3\}$ and a \emph{sense} $s \in \{+, -\}$, where $+$ denotes outward (away from unity) and $-$ denotes inward (toward unity).
+\end{definition}
+
+\begin{definition}[Scalar dimension]
+\label{def:scalar-dim}
+A \emph{scalar dimension} is an independent degree of freedom of motion. It is not a spatial direction; it is an algebraic coordinate carrying a displacement with a sense. There are exactly three scalar dimensions (P3).
+\end{definition}
+
+\begin{definition}[Unity datum]
+\label{def:datum}
+The \emph{unity datum} is the reference ratio $s/t = 1/1$ from which all displacements are measured. All three scalar dimensions share a common datum (P5).
+\end{definition}
+
+\begin{definition}[Admissible state]
+\label{def:admissible}
+An \emph{admissible state} is an assignment of displacement values to the three scalar dimensions that satisfies all constraints derived from P1--P5, P5$'$, and A5. The set of all admissible states is the \emph{admissible state set}.
+\end{definition}
+
+\begin{definition}[Closure]
+\label{def:closure}
+A sequence of admissible states \emph{closes} if it returns to its starting configuration after a finite number of steps. A closed sequence is a \emph{cycle}. The \emph{order} of a cycle is its minimal period.
+\end{definition}
+
+\begin{definition}[Restoration]
+\label{def:restoration}
+A \emph{restoration} is a return to the datum configuration after traversal of a complete cycle. Two cycles that require distinct restoration paths are \emph{independently restorable}.
+\end{definition}
+
+\begin{definition}[Equivalence relations]
+\label{def:equivalences}
+Two admissible organizations are \emph{equivalent} if they are related by any combination of:
+\begin{enumerate}[label=(\roman*)]
+\item \emph{relabeling}: permutation of dimension indices within a sector,
+\item \emph{reversal}: replacing $s$ by $-s$ in a cycle (reversing traversal direction),
+\item \emph{translation}: shifting the cycle origin,
+\item \emph{phase-origin shift}: shifting the vibrational phase reference.
+\end{enumerate}
+Canonical statements are made up to these equivalences.
+\end{definition}
+
+\subsection{Postulates and axiom}
+
+\begin{description}
+\item[P1 (Discreteness).] Motion exists in discrete, indivisible units. The smallest departure from the datum is one unit displacement.
+
+\item[P2 (Two senses).] Each scalar dimension admits exactly two senses: inward ($-$) and outward ($+$) relative to the datum.
+
+\item[P3 (Three dimensions).] Motion can exist independently in three scalar dimensions.
+
+\item[P4 (Vibrational occupation).] One scalar dimension (conventionally dimension~3) is occupied by the primitive vibration: alternating displacement between the two senses within a single dimension.
+
+\item[P5 (Shared datum).] All three scalar dimensions share a common unity datum.
+
+\item[P5$'$ (Datum neutrality).] The shared datum is the neutral condition relative to which all admissible structural invariants vanish. Restoration to datum requires annihilation of every invariant the closure structure preserves, not merely return of the visible state. This extends P5 from a positional reference to a structural one and is the paper's only substantive strengthening beyond the base postulates. Without P5$'$, the primitive theory determines state-return but underdetermines whether restoration excludes retained closure invariants; P5$'$ resolves this underdetermination. It also preserves fidelity to the displacement algebra (which requires two independently variable magnetic coordinates) and yields useful downstream structure. Whether P5$'$ can be reduced to P1--P5 is open. See \S\ref{sec:second-magnetic}.
+
+\item[A5 (Rotational coupling).] Rotation---cyclic return to the starting configuration---requires exactly two dimensions.
+\end{description}
+
+\subsection{The admissibility problem}
+
+The central question of this paper:
+
+\medskip
+\noindent\emph{Given the primitive objects, postulates P1--P5, principle P5$'$, and axiom A5, what is the minimal compact organization of admissible scalar-motion states, and is it unique up to the equivalences of Definition~\ref{def:equivalences}?}
+\medskip
+
+The remainder of the paper answers this question.
+
+% ====================================================================
+\section{Primitive Orientation Set and Admissibility Constraints}
+\label{sec:constraints}
+% ====================================================================
+
+\subsection{Primitive orientation set}
+
+\begin{definition}[Primitive orientation set]
+\label{def:orientation-set}
+The \emph{primitive orientation set} is
+\[
+V = \{(d, s) : d \in \{1, 2, 3\},\; s \in \{+, -\}\}.
+\]
+Each element $(d, s)$ represents a unit displacement in dimension $d$ with sense $s$. The set $V$ has cardinality $|V| = 6$.
+\end{definition}
+
+\subsection{Constraint C1: Anti-sense exclusion}
+
+\begin{proposition}[Anti-sense exclusion]
+\label{prop:C1}
+No admissible unit state contains both $(d, +)$ and $(d, -)$ in the same scalar dimension simultaneously.
+\end{proposition}
+
+\begin{proof}
+A unit displacement is the smallest departure from the datum (P1). The senses $+$ and $-$ are the only two directions of departure (P2). Simultaneous occupation of both senses in the same dimension would constitute zero net displacement---return to the datum---which is not a unit of motion. Since P1 requires discrete indivisible units, no admissible state carries both senses in one dimension.
+\end{proof}
+
+\subsection{Constraint C2: Rotational two-dimensionality}
+
+\begin{proposition}[Rotational closure requires two dimensions]
+\label{prop:C2}
+Admissible rotational closure requires support on at least two scalar dimensions.
+\end{proposition}
+
+\begin{proof}
+By A5, rotation requires two dimensions. A single dimension can oscillate (alternate between $+$ and $-$) but cannot rotate: rotation requires return to the starting configuration via a path that does not retrace itself, which demands a second independent coordinate.
+\end{proof}
+
+\begin{remark}[Minimal rotational closure]
+\label{rem:minimal-rotation}
+A5 states that rotation requires two dimensions; it does not state that rotation \emph{uses} more than two. Any three-dimensional rotational organization would decompose, under the $2+1$ structure of Corollary~\ref{cor:2plus1}, into a two-dimensional rotation plus a separate vibrational component. There is therefore no admissible rotational closure on three dimensions that is not reducible to a two-dimensional rotation coupled to the vibrational dimension. We take the minimal reading throughout: admissible rotation acts on exactly two dimensions.
+\end{remark}
+
+\subsection{Constraint C3: Vibrational occupation}
+
+\begin{proposition}[Vibrational occupancy]
+\label{prop:C3}
+Under P4, dimension~3 carries alternating two-phase vibrational occupation and is not available as an independent rotational coordinate.
+\end{proposition}
+
+\begin{proof}
+P4 assigns dimension~3 to the primitive vibration. The vibration alternates between $(3, +)$ and $(3, -)$. By Proposition~\ref{prop:C1}, these cannot coexist; they alternate in sequence. By Proposition~\ref{prop:C2}, rotation requires two dimensions; dimension~3 is occupied by the vibration and cannot simultaneously serve as a rotational coordinate. (It may, however, be \emph{visible} to the rotational organization through the shared datum---see Proposition~\ref{prop:C4}.)
+\end{proof}
+
+\subsection{Constraint C4: Shared-datum mediation}
+
+\begin{proposition}[Shared-datum non-isolation]
+\label{prop:C4}
+When all three scalar dimensions share a common datum (P5), the vibrationally occupied dimension is not isolated from the rotational organization: vibrational phase is comparable to rotational state through the shared reference.
+\end{proposition}
+
+\begin{proof}
+P5 states that all three dimensions reference the same datum. The vibrational displacement in dimension~3 is measured from this shared datum; so is the rotational displacement in dimensions~1 and~2. Since both are referenced to a common point, a specification of the vibrational phase (which of $(3, +)$ or $(3, -)$) is meaningful relative to the rotational state, and vice versa. This establishes comparability---the two sectors are not informationally isolated from each other. Whether this comparability amounts to a specific structural coupling (such as a covering map) is a stronger claim that must be earned later (\S\ref{sec:covering-uniqueness}).
+\end{proof}
+
+\begin{corollary}[$2+1$ decomposition]
+\label{cor:2plus1}
+The admissibility problem decomposes into a $2+1$ organization: two rotational dimensions (1 and 2) and one vibrational dimension (3), with cross-sector comparability through the shared datum.
+\end{corollary}
+
+\begin{proof}
+Propositions~\ref{prop:C2} and~\ref{prop:C3} assign dimensions~1 and~2 to rotation and dimension~3 to vibration. Proposition~\ref{prop:C4} establishes that the two sectors are not isolated: vibrational phase and rotational state are comparable through the common datum. The decomposition is $2+1$ with comparability, not $2 \oplus 1$ (direct sum, which would mean isolation).
+\end{proof}
+
+% ====================================================================
+\section{The Admissible State Set}
+\label{sec:complex}
+% ====================================================================
+
+\subsection{Admissible states}
+
+The primitive orientation set $V$ has 6 elements. An admissible state is a subset of $V$ satisfying anti-sense exclusion (Proposition~\ref{prop:C1}).
+
+\begin{proposition}[Admissible state count]
+\label{prop:faces}
+The admissible states that select at most one sense per dimension number $3^3 = 27$ (three choices per dimension: $+$, $-$, or unoccupied). Of these, $2^3 = 8$ are fully occupied (one sense chosen in each dimension).
+\end{proposition}
+
+\begin{proof}
+Anti-sense exclusion (Proposition~\ref{prop:C1}) allows at most one of $(d, +)$ and $(d, -)$ per dimension. For each dimension, the admissible choices are $\{(d, +)\}$, $\{(d, -)\}$, or $\emptyset$. With three independent dimensions, the total count is $3^3 = 27$. The fully occupied states number $2^3 = 8$.
+\end{proof}
+
+\subsection{Closure classes}
+
+\begin{definition}[Closure class]
+\label{def:closure-class}
+A \emph{closure class} on a subset of dimensions is a sequence of admissible states that:
+\begin{enumerate}[label=(\roman*)]
+\item involves only the specified dimensions,
+\item visits each admissible sense combination exactly once,
+\item returns to the starting state after a finite number of steps.
+\end{enumerate}
+The \emph{order} of the closure class is the number of distinct states visited.
+\end{definition}
+
+On the two rotational dimensions (1 and 2), each with two senses, there are $2 \times 2 = 4$ fully occupied states: $(+,+)$, $(+,-)$, $(-,-)$, $(-,+)$. Any closure class that visits all four is a 4-cycle.
+
+On the vibrational dimension (3) alone, there are 2 states: $(3, +)$ and $(3, -)$. The vibration alternates between them, forming a 2-cycle.
+
+\subsection{Restoration classes}
+
+\begin{definition}[Restoration class]
+\label{def:restoration-class}
+A closure class is \emph{self-restoring} if its traversal returns to the datum without external input. Two closure classes are \emph{independently restorable} if neither's restoration can be achieved by relabeling, reversal, or translation of the other.
+\end{definition}
+
+This definition will be essential in \S\ref{sec:second-magnetic}, where we must distinguish the second magnetic cycle from a shadow of the first.
+
+\subsection{Canonical symmetries}
+
+Four types of equivalence are modded out throughout the paper (Definition~\ref{def:equivalences}):
+
+\begin{enumerate}[label=(\roman*)]
+\item \emph{Relabeling}: swapping dimension indices (e.g., calling dimension~1 ``$a$'' and dimension~2 ``$b$,'' or vice versa). This is a convention, not structure.
+
+\item \emph{Reversal}: traversing a cycle in the opposite direction. The cycle $(+,+) \to (+,-) \to (-,-) \to (-,+)$ and its reverse $(+,+) \to (-,+) \to (-,-) \to (+,-)$ represent the same closure class.
+
+\item \emph{Translation}: shifting the origin of a cycle. Starting at $(+,+)$ versus starting at $(+,-)$ does not change the cycle's structure.
+
+\item \emph{Phase-origin shift}: in the vibrational dimension, choosing whether the cycle starts at $(3, +)$ or $(3, -)$.
+\end{enumerate}
+
+Any claim of ``uniqueness'' or ``canonicality'' in this paper means uniqueness up to these four equivalences.
+
+\subsection{From admissible subsets to compact closure}
+
+The admissible state set catalogues what is \emph{allowed}. It does not yet determine what is \emph{compelled}. The 27 admissible subsets include many that do not close, many that close trivially, and many that are related by the equivalences of Definition~\ref{def:equivalences}. The task of the next three sections is to classify the closure classes that are canonical under these equivalences and to determine whether the restoration structure requires additional compact sectors beyond the first.
+
+\begin{remark}[Faithful representation criterion]
+\label{rem:faithful-criterion}
+A later section of this paper (\S\ref{sec:displacement}) will claim that Larson's displacement triple $(a, b, c)$ \cite{Larson1979} is faithfully represented on the compact fiber. By \emph{faithful representation} we will mean: coordinate assignment preserving sector type (magnetic vs.\ electric), preserving admissible composition rules, preserving sign and phase structure, and preserving closure and restoration distinctions. This criterion is stated here so that the reader can evaluate the later theorem against it.
+\end{remark}
+
+% ====================================================================
+\section{Canonical Primary Magnetic Cycle}
+\label{sec:primary-magnetic}
+% ====================================================================
+
+The two rotational dimensions (1 and 2), each carrying two senses, produce four fully occupied admissible states. This section defines admissible rotational adjacency, proves that the four states form a closure class of order~4, and establishes its cyclicity and canonical form.
+
+\subsection{The four rotational states}
+
+Label the senses in dimensions~1 and~2 as a pair $(s_1, s_2) \in \{+, -\}^2$. The four fully occupied rotational states are:
+\[
+R = \{(+,+),\; (+,-),\; (-,-),\; (-,+)\}.
+\]
+
+\begin{lemma}[Rotational state count]
+\label{lem:rot-count}
+The set $R$ has exactly four elements. No additional admissible fully occupied rotational state exists on two dimensions with two senses per dimension.
+\end{lemma}
+
+\begin{proof}
+Each dimension contributes two choices (P2). Anti-sense exclusion (Proposition~\ref{prop:C1}) does not reduce this count, since each dimension independently selects one sense. The count is $2 \times 2 = 4$.
+\end{proof}
+
+\subsection{Admissible rotational adjacency}
+
+The closure-class definition (Definition~\ref{def:closure-class}) requires that a sequence of states close, but it does not yet specify which transitions between states are \emph{primitive}. We need a notion of adjacency.
+
+\begin{definition}[Primitive rotational step]
+\label{def:rot-step}
+A \emph{primitive rotational step} is a transition between two rotational states in $R$ that changes the sense in exactly one dimension while preserving the other. The \emph{rotational adjacency graph} $G_R$ has vertex set $R$ and edges connecting states that differ in exactly one coordinate.
+\end{definition}
+
+\begin{proposition}[Structure of $G_R$]
+\label{prop:adjacency-graph}
+The rotational adjacency graph $G_R$ is the 4-cycle graph $C_4$: each vertex has exactly two neighbors, and the graph is connected.
+\end{proposition}
+
+\begin{proof}
+Each state in $R$ has two coordinates, each of which can be flipped independently. So each state has exactly two neighbors (one per coordinate flip). Explicitly:
+\begin{align*}
+(+,+) &\leftrightarrow (+,-) \quad \text{and} \quad (+,+) \leftrightarrow (-,+), \\
+(+,-) &\leftrightarrow (-,-) \quad \text{and} \quad (+,-) \leftrightarrow (+,+), \\
+(-,-) &\leftrightarrow (-,+) \quad \text{and} \quad (-,-) \leftrightarrow (+,-), \\
+(-,+) &\leftrightarrow (+,+) \quad \text{and} \quad (-,+) \leftrightarrow (-,-).
+\end{align*}
+The resulting graph is $(+,+) - (+,-) - (-,-) - (-,+) - (+,+)$, which is $C_4$.
+\end{proof}
+
+\begin{remark}[Why simultaneous flips are not primitive]
+\label{rem:no-double-flip}
+A transition that flips both coordinates simultaneously (e.g., $(+,+) \to (-,-)$) changes two senses in one step. Since each sense is an independent degree of freedom (P2, P3), a double flip is a composed move: two primitive steps executed simultaneously. It is an edge of $G_R^2$ (the square of the adjacency graph), not of $G_R$ itself. The distinction matters for cyclicity: the adjacency graph $G_R = C_4$ admits a unique Hamiltonian cycle (up to reversal and origin), whereas the complete graph $K_4$ would admit three.
+\end{remark}
+
+\subsection{Cyclic closure}
+
+\begin{proposition}[Existence and uniqueness of the Hamiltonian cycle on $G_R$]
+\label{prop:4cycle-exists}
+The adjacency graph $G_R = C_4$ admits exactly one Hamiltonian cycle, up to reversal and translation.
+\end{proposition}
+
+\begin{proof}
+$C_4$ is itself a cycle. Its unique Hamiltonian cycle is the cycle graph itself. Reversal gives the same cycle traversed backward; translation shifts the starting vertex. No other Hamiltonian cycle exists because every edge of $C_4$ must be used (there are exactly 4 edges and 4 vertices).
+\end{proof}
+
+\subsection{Canonicality}
+
+\begin{theorem}[Canonical primary magnetic cycle]
+\label{thm:primary-magnetic}
+Under primitive rotational adjacency (Definition~\ref{def:rot-step}), the admissible compact closure class on the two rotational dimensions is isomorphic to $\mathbb{Z}/4\mathbb{Z}$, unique up to relabeling, reversal, and translation.
+\end{theorem}
+
+\begin{proof}
+By Proposition~\ref{prop:adjacency-graph}, the adjacency graph is $C_4$. By Proposition~\ref{prop:4cycle-exists}, $C_4$ has a unique Hamiltonian cycle up to reversal and translation. Relabeling (swapping dimensions~1 and~2) acts on $R$ by $(s_1, s_2) \mapsto (s_2, s_1)$, which is an automorphism of $C_4$. The quotient by relabeling, reversal, and translation leaves a single equivalence class. The cycle has order~4 and is generated by a single primitive step, so it is isomorphic to $\mathbb{Z}/4\mathbb{Z}$.
+\end{proof}
+
+This theorem earns the first magnetic sector. The key structural input is that primitive rotational adjacency forces the adjacency graph to be $C_4$ rather than $K_4$, which is what makes the Hamiltonian cycle unique. It is not yet ``all magnetism''---the question of whether a second, independent magnetic cycle exists is deferred to \S\ref{sec:second-magnetic}.
+
+\subsection{Realized oriented closure}
+
+Theorem~\ref{thm:primary-magnetic} establishes the \emph{abstract} cycle class: $\mathbb{Z}/4\mathbb{Z}$, unique up to reversal and relabeling. But a realized physical closure is not merely an abstract cycle class. It is a cycle together with a specific generator---the primitive step that is actually executed at each transition. This distinction will be essential in \S\ref{sec:second-magnetic}.
+
+\begin{definition}[Realized closure]
+\label{def:realized-closure}
+A \emph{realized closure} on a state set $R$ is a pair $(C, g)$, where $C$ is an abstract closure class (a cyclic permutation of $R$) and $g$ is a chosen generator of $C$: a specific primitive step such that iterating $g$ produces the traversal $r_0 \to g(r_0) \to g^2(r_0) \to \cdots \to g^{N-1}(r_0) \to r_0$.
+\end{definition}
+
+\begin{proposition}[Orientation is intrinsic to realized closure]
+\label{prop:orientation-intrinsic}
+On the primary magnetic cycle $C_4$, the two generators $g$ and $g^{-1}$ determine the same abstract cycle class but distinct realized closures. The distinction is not a labeling convention: it is encoded in the sequence of primitive adjacency steps.
+\end{proposition}
+
+\begin{proof}
+The generators $g$ and $g^{-1}$ both generate the same abstract cycle class: the unordered set of states visited is the same, and the set of edges traversed over a full cycle is the same. But a realized closure is the pair $(C, g)$, not the abstract class $C$ alone (Definition~\ref{def:realized-closure}). The pairs $(C, g)$ and $(C, g^{-1})$ are distinct because $g \neq g^{-1}$ in $\mathbb{Z}/4\mathbb{Z}$ (since $g$ has order~4, not~2). The realized closure does not identify generators: it records which primitive step is executed at each transition. Since both $g$ and $g^{-1}$ are admissible primitive steps (each changes one sense coordinate per Definition~\ref{def:rot-step}), the two realized closures are both admissible but structurally distinguishable. Orientation is therefore intrinsic to realized closure, not an external labeling convention.
+\end{proof}
+
+\begin{remark}
+\label{rem:reversal-levels}
+This clarifies the role of reversal at two levels. At the \emph{abstract} level, reversal is a legitimate equivalence: $g$ and $g^{-1}$ define the same unoriented cycle, and Theorem~\ref{thm:primary-magnetic} correctly identifies a unique class up to reversal. At the \emph{realized} level, a physical closure must choose a generator---it must actually traverse the cycle in some direction. The two choices are structurally distinguishable. This does not contradict the canonicality theorem; it refines its meaning. The canonical \emph{class} is unique, but a realized instance of that class carries orientation as intrinsic content.
+\end{remark}
+
+% ====================================================================
+\section{Connected Compactness and Phase Organization}
+\label{sec:connectivity}
+% ====================================================================
+
+Before treating the electric sector, we need a principle that governs how non-isolated sectors combine into compact structures. This section provides that bridge.
+
+\subsection{Connected versus disjoint compact organization}
+
+\begin{definition}[Connected compact closure]
+\label{def:connected-compact}
+A compact closure class on a state set $S$ is \emph{connected} if it consists of a single cycle visiting every element of $S$. It is \emph{disjoint} if it decomposes into two or more cycles on proper subsets of $S$, with no transitions between them.
+\end{definition}
+
+\begin{proposition}[Connected compactness from non-isolation]
+\label{prop:connected-compact}
+Let $S = S_1 \times S_2$ be a state set formed from two sectors, where $S_1$ carries a compact closure class and $S_2$ carries a complementary label (such as a phase). If the two sectors are non-isolated---i.e., the label in $S_2$ is comparable to the state in $S_1$ through a shared reference (Proposition~\ref{prop:C4})---then the minimal compact closure that organizes the full non-isolated state set $S$ is connected rather than disjoint. (By \emph{minimal full}, we mean: a compact realization that actually traverses states in both values of $S_2$, rather than merely duplicating a realization of $S_1$ alone.)
+\end{proposition}
+
+\begin{proof}
+A disjoint organization would partition $S$ into subsets $S^{(1)} = S_1 \times \{+\}$ and $S^{(2)} = S_1 \times \{-\}$, with each subset carrying an independent copy of the $S_1$ closure and no transitions between them. In such an organization, the label in $S_2$ is never accessed during traversal of either cycle: the two copies are informationally isolated despite sharing a state set. But by hypothesis (non-isolation), the $S_2$ label is comparable to the $S_1$ state through the shared datum. An organization that never transitions between phase values fails to realize this comparability in its closure structure. It is therefore not a compact realization of the full non-isolated state set, but merely a duplicated compact realization of $S_1$ alone. The minimal full compact closure on the non-isolated state set must be connected.
+\end{proof}
+
+\begin{remark}[What this does and does not prove]
+\label{rem:connectivity-limits}
+Proposition~\ref{prop:connected-compact} establishes that the canonical organization is connected, not that it has a specific cyclic form. The cyclic structure of the connected closure must be proved separately for each case. The proposition rules out the disjoint alternative; it does not by itself determine the specific adjacency or traversal order within the connected cycle.
+\end{remark}
+
+% ====================================================================
+\section{The Electric Sector}
+\label{sec:electric}
+% ====================================================================
+
+The vibrational dimension (3) alternates between two phases: $(3, +)$ and $(3, -)$. By Proposition~\ref{prop:C4}, this phase is comparable to the magnetic state through the shared datum. This section establishes the 8-state electric organization, its connected closure, and the natural degree-2 projection to the magnetic cycle.
+
+\subsection{The electric state set}
+
+\begin{definition}[Electric state]
+\label{def:electric-state}
+An \emph{electric state} is a pair $(m, \phi)$ where $m \in \mathbb{Z}/4\mathbb{Z}$ is a magnetic state and $\phi \in \{+, -\}$ is a vibrational phase. The set of electric states is
+\[
+E = \mathbb{Z}/4\mathbb{Z} \times \{+, -\},
+\]
+with $|E| = 8$.
+\end{definition}
+
+\subsection{Connected closure}
+
+\begin{theorem}[Connected electric closure]
+\label{thm:electric-connected}
+The minimal full compact closure class on $E$ is connected: it consists of a single cycle of order~8 visiting all electric states.
+\end{theorem}
+
+\begin{proof}
+Apply Proposition~\ref{prop:connected-compact} with $S_1 = \mathbb{Z}/4\mathbb{Z}$ (the magnetic cycle, which carries a compact closure by Theorem~\ref{thm:primary-magnetic}) and $S_2 = \{+, -\}$ (the vibrational phase). The two sectors are non-isolated by Proposition~\ref{prop:C4}. Therefore the compact closure on $E = S_1 \times S_2$ that realizes the full non-isolated state set is connected rather than disjoint.
+
+A connected compact closure on $E$ must visit all $|E| = 8$ states (Definition~\ref{def:closure-class}(ii)) in a single cycle (Definition~\ref{def:connected-compact}). Since no state is omitted and no decomposition into subcycles is permitted by connectedness, the closure is a single cycle of order~8.
+\end{proof}
+
+\subsection{Existence of a connected covering traversal}
+
+\begin{proposition}[Connected 8-state covering traversal exists]
+\label{prop:8cycle-exists}
+The set $E$ admits at least one connected traversal of order~8 that covers the magnetic cycle twice (once per vibrational phase).
+\end{proposition}
+
+\begin{proof}
+Consider the sequence
+\[
+(0, +) \to (1, +) \to (2, +) \to (3, +) \to (0, -) \to (1, -) \to (2, -) \to (3, -) \to (0, +).
+\]
+This visits each of the 8 elements of $E$ exactly once and returns to the start, covering the magnetic cycle forward in phase~$+$ and then forward in phase~$-$. Two of its transitions---$(3,+) \to (0,-)$ and $(3,-) \to (0,+)$---are composed moves (changing both $m$ and $\phi$). This establishes existence of a connected covering traversal at the coarse level; the primitive-step decomposition is addressed in \S\ref{sec:electric-adjacency}.
+\end{proof}
+
+\subsection{The covering map}
+
+Regardless of which specific 8-cycle is realized, the set $E$ carries a natural projection.
+
+\begin{theorem}[Degree-2 covering]
+\label{thm:covering}
+The electric state set $E$ carries a canonical degree-2 projection to the magnetic cycle:
+\[
+\pi: E \to \mathbb{Z}/4\mathbb{Z}, \qquad \pi(m, \phi) = m.
+\]
+This map is surjective and 2-to-1, with fiber $\pi^{-1}(m) = \{(m, +), (m, -)\}$ for each $m$. If one chooses any realized connected 8-cycle identification $E \cong \mathbb{Z}/8\mathbb{Z}$ (such as the one exhibited in Proposition~\ref{prop:8cycle-exists}), then $\pi$ is represented by the group homomorphism $k \mapsto k \bmod 4$, with kernel $\{0, 4\} \cong \mathbb{Z}/2\mathbb{Z}$ (the phase-exchange operation).
+\end{theorem}
+
+\begin{proof}
+The map $\pi(m, \phi) = m$ forgets the vibrational phase. Surjectivity: every $m \in \mathbb{Z}/4\mathbb{Z}$ has preimages $(m, +)$ and $(m, -)$. The map is 2-to-1 by construction. Under the exhibited identification $E \cong \mathbb{Z}/8\mathbb{Z}$ (where element $k$ corresponds to $(k \bmod 4,\, \text{phase from } \lfloor k/4 \rfloor)$), the map becomes $\pi(k) = k \bmod 4$, which is a group homomorphism with kernel $\{0, 4\} \cong \mathbb{Z}/2\mathbb{Z}$.
+\end{proof}
+
+\subsection{What has been earned}
+
+At this stage, the electric sector provides:
+\begin{enumerate}[label=(\roman*)]
+\item an 8-state state set $E = \mathbb{Z}/4\mathbb{Z} \times \{+, -\}$,
+\item a connected compact closure of order~8 (Theorem~\ref{thm:electric-connected}),
+\item at least one explicit 8-cycle (Proposition~\ref{prop:8cycle-exists}),
+\item a canonical degree-2 covering map $\pi: E \to \mathbb{Z}/4\mathbb{Z}$ (Theorem~\ref{thm:covering}).
+\end{enumerate}
+
+What has \emph{not} yet been earned: the claim that the 8-cycle is \emph{unique} up to the paper's equivalences (this requires formalizing electric adjacency), or that the covering map $\pi$ is the unique admissible cross-sector projection (this requires a stronger uniqueness argument, addressed in \S\ref{sec:covering-uniqueness}). Both of these are addressed in the subsections that follow.
+
+\subsection{Primitive electric adjacency}
+\label{sec:electric-adjacency}
+
+To close the electric-sector canonicality question, we formalize the admissible transitions and enumerate the Hamiltonian cycles.
+
+\begin{definition}[Primitive electric step]
+\label{def:electric-step}
+A \emph{primitive electric step} on $E = \mathbb{Z}/4\mathbb{Z} \times \{+,-\}$ is one of two types:
+\begin{enumerate}[label=(\alph*)]
+\item \emph{Magnetic step}: $(m, \phi) \to (m \pm 1, \phi)$---advance or retreat one magnetic position, phase unchanged. Both forward and backward magnetic steps are primitive because the underlying magnetic adjacency graph $G_R = C_4$ has two adjacency directions at each vertex.
+\item \emph{Phase step}: $(m, \phi) \to (m, -\phi)$---flip the vibrational phase at the same magnetic position.
+\end{enumerate}
+No other primitive electric transitions exist: any transition that changes both $m$ and $\phi$ simultaneously is a composed move.
+\end{definition}
+
+\begin{proposition}[Electric adjacency graph]
+\label{prop:electric-adjacency}
+The electric adjacency graph $G_E$ under primitive electric steps is an 8-vertex graph of degree~3: each vertex $(m, \phi)$ has two magnetic neighbors and one phase neighbor. The graph is connected.
+\end{proposition}
+
+\begin{proof}
+Each state $(m, \phi) \in E$ has magnetic neighbors $(m \pm 1, \phi)$ and phase neighbor $(m, -\phi)$. Total degree: 3. Connectedness follows because any two states can be linked by a sequence of magnetic and phase steps.
+\end{proof}
+
+\begin{proposition}[Enumeration of Hamiltonian cycles]
+\label{prop:electric-enumeration}
+The graph $G_E$ has exactly 12 oriented Hamiltonian cycles (equivalently, 12 distinct starting-point-normalized traversals). Under the symmetry group (magnetic translation, magnetic reversal, phase-origin shift), these fall into exactly two orbits:
+\begin{enumerate}[label=(\roman*)]
+\item \emph{Zigzag orbit} (4 cycles): alternating phase and magnetic steps. Pattern: phase, magnetic, phase, magnetic, phase, magnetic, phase, magnetic. Representative:
+\[
+(0,+) \to (0,-) \to (1,-) \to (1,+) \to (2,+) \to (2,-) \to (3,-) \to (3,+) \to (0,+).
+\]
+\item \emph{Block orbit} (8 cycles): one phase step, three consecutive magnetic steps, one phase step, three consecutive magnetic steps. Representative:
+\[
+(0,+) \to (0,-) \to (1,-) \to (2,-) \to (3,-) \to (3,+) \to (2,+) \to (1,+) \to (0,+).
+\]
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+Exhaustive enumeration on the 8-vertex graph $G_E$. Fixing the starting vertex at $(0, +)$ and searching all paths of length~8 using only primitive electric steps that return to $(0, +)$ yields exactly 12 oriented Hamiltonian cycles. Application of the 16-element symmetry group (4 magnetic translations $\times$ 2 magnetic reversals $\times$ 2 phase-origin shifts) partitions these into two orbits of sizes 4 and 8 as stated.
+\end{proof}
+
+\begin{theorem}[Canonical electric cycle]
+\label{thm:electric-canonical}
+Among the two Hamiltonian orbit types on $G_E$, only the block orbit is compatible with the degree-2 covering structure $\pi: E \to \mathbb{Z}/4\mathbb{Z}$. The electric 8-cycle is therefore canonical up to the paper's equivalences.
+\end{theorem}
+
+\begin{proof}
+Consider the magnetic projection of each orbit type---that is, the sequence of magnetic states $m$ visited, ignoring phase. The \emph{net magnetic winding} is the sum of magnetic displacements: $+1$ for a forward step $m \to m+1$, $-1$ for a backward step, $0$ for a phase step (which does not change $m$).
+
+For the block orbit, the projection $\pi$ traces the magnetic cycle forward in one phase sheet (e.g., $0 \to 1 \to 2 \to 3$ in phase~$-$), then backward in the other ($3 \to 2 \to 1 \to 0$ in phase~$+$). The net magnetic winding is $+4 + (-4) = 0$: two complete traversals that cancel. This is a degree-2 winding of the magnetic cycle, one traversal per phase sheet.
+
+For the zigzag orbit, the projection visits each magnetic state twice consecutively ($0, 0, 1, 1, 2, 2, 3, 3$) with net magnetic winding $+4 \neq 0$. The zigzag orbit does not traverse the magnetic cycle completely in either phase sheet; it interleaves phase flips with single magnetic steps. It is a connected 8-cycle on $E$ but not a degree-2 covering traversal.
+
+Since the electric sector is defined as a degree-2 cover of the magnetic cycle (Theorem~\ref{thm:covering}), only the block orbit is admissible. Within the block orbit, all 8 cycles are equivalent under the symmetry group.
+\end{proof}
+
+\begin{remark}[The exhibited cycle revisited]
+\label{rem:exhibited-revisited}
+The 8-cycle exhibited in Proposition~\ref{prop:8cycle-exists}---$(0,+) \to (1,+) \to \cdots \to (3,+) \to (0,-) \to \cdots \to (3,-) \to (0,+)$---contains the composed transition $(3,+) \to (0,-)$, which changes both $m$ and $\phi$ simultaneously. Under the primitive-step definition, this is not a single edge of $G_E$. The canonical block-orbit cycle corrects this: it uses only primitive steps while achieving the same covering structure. The two are equivalent as coverings but differ in their step decomposition.
+\end{remark}
+
+% ====================================================================
+\section{Independent Conjugate Magnetic Sector}
+\label{sec:second-magnetic}
+% ====================================================================
+
+This is the central structural question of the paper. The primary magnetic cycle (\S\ref{sec:primary-magnetic}) returns the system to its starting \emph{state} after four steps. But does state-return exhaust the restoration requirement, or does the closure carry additional structural content that must also be cancelled? This section argues that a single cycle leaves a nontrivial \emph{restoration residue}, that full datum-restoration requires cancellation of this residue, and that the cancellation requires an independent conjugate sector.
+
+\begin{remark}[What happens without P5$'$]
+\label{rem:without-P5prime}
+Without P5$'$, state-return alone suffices for restoration: a cycle that returns to its starting sense-pair is considered fully restored regardless of traversal history. In that case, the traversal record is present (by Proposition~\ref{prop:orientation-intrinsic}) but does not block restoration. The second magnetic sector is then not forced: the primary $\mathbb{Z}/4\mathbb{Z}$ plus the electric $\mathbb{Z}/8\mathbb{Z}$ would yield a fiber of the form $\mathbb{Z}/4 \times \mathbb{Z}/8$ with capacity $32$, not $128$. The full product $\mathbb{Z}/4 \times \mathbb{Z}/4 \times \mathbb{Z}/8$ requires P5$'$. This is exactly why P5$'$ is stated as an explicit principle: it is the decision point that determines whether the theory has one or two magnetic sectors.
+\end{remark}
+
+\subsection{State closure versus restoration closure}
+
+\begin{definition}[State closure]
+\label{def:state-closure}
+A cycle is \emph{state-closed} if it returns to the same sense-pair after a complete traversal: $g^N = e$ in the state group.
+\end{definition}
+
+\begin{definition}[Restoration closure]
+\label{def:restoration-closure}
+A cycle is \emph{restoration-closed} if it returns to the datum with no residual traversal content. Restoration closure requires state closure but may require more.
+\end{definition}
+
+The distinction is this: state closure tracks \emph{where} the system is; restoration closure tracks \emph{how} it got there. A cycle that returns to its starting state may nevertheless carry a record of its oriented traversal---a winding that is invisible to the state but visible to the shared datum.
+
+\subsection{Oriented traversal residue}
+
+By Proposition~\ref{prop:orientation-intrinsic}, a realized closure carries orientation as intrinsic content: the generator $g$ (or $g^{-1}$) is part of the structure, not optional metadata. The traversal record is the natural counting invariant of realized generator applications.
+
+\begin{definition}[Traversal record]
+\label{def:traversal-record}
+Let $(C, g)$ be a realized closure (Definition~\ref{def:realized-closure}) on a state set $R$. The \emph{traversal record} of $k$ complete cycles is $k \cdot [g] \in \mathbb{Z}$, where $[g] = +1$ for the chosen generator and $[g^{-1}] = -1$ for its inverse. The traversal record is additive: concatenating realized closures adds their records.
+\end{definition}
+
+\begin{proposition}[Nontrivial restoration residue of a single cycle]
+\label{prop:nontrivial-residue}
+One complete forward traversal of the primary magnetic cycle is state-closed ($g^4 = e$ in $R$) but carries traversal record $[g] = +1 \neq 0$. The restoration residue is nontrivial.
+\end{proposition}
+
+\begin{proof}
+By construction, $g^4 = e$ restores the state. But the traversal record is additive: one forward traversal contributes $+1$, two contribute $+2$, and so on. After one complete cycle, the record is $+1$, not $0$. The record distinguishes a system that has completed one forward traversal from a system that has never been traversed, even though both are in the same state.
+\end{proof}
+
+The traversal record is the mathematical object that the previous draft called ``rotational handedness.'' It is now a formal integer-valued invariant rather than an intuition.
+
+\subsection{Datum restoration requires zero residue}
+
+The key question is whether restoration to the datum requires only state-return or also cancellation of the traversal record. We now apply P5$'$, the datum-neutrality principle stated in \S\ref{sec:primitives}: the shared datum is the neutral condition relative to which all admissible structural invariants must vanish, not merely the zero displacement state.
+
+\begin{lemma}[Residual invariant exclusion]
+\label{lem:residual-exclusion}
+Under P5$'$, any admissible invariant of the closure structure that retains a nonzero value after state-return constitutes residual content relative to the datum. Restoration to the datum requires the vanishing of all such invariants.
+\end{lemma}
+
+\begin{proof}
+By P5$'$, the datum is the configuration at which all admissible closure invariants vanish. If an invariant $I$ is admissible (determined by the closure structure and the primitives, not by external convention) and $I \neq 0$ after state-return, then the system is not at the datum. Restoration therefore requires $I = 0$.
+\end{proof}
+
+\begin{proposition}[Full restoration requires residue cancellation]
+\label{prop:zero-residue}
+Restoration to the shared datum requires not only state-return but vanishing of the traversal record.
+\end{proposition}
+
+\begin{proof}
+The traversal record $[g] \in \mathbb{Z}$ is an admissible closure invariant: it is determined by the realized closure structure (Definition~\ref{def:traversal-record}) and is intrinsic to the primitive adjacency (Proposition~\ref{prop:orientation-intrinsic}). It is not an external convention. By Lemma~\ref{lem:residual-exclusion} (under P5$'$), any nonzero admissible invariant after state-return constitutes residual content. After one complete primary cycle, the traversal record is $[g] = +1 \neq 0$ (Proposition~\ref{prop:nontrivial-residue}). Therefore the system is not fully restored to the datum. Restoration requires $\sum [g_i] = 0$.
+\end{proof}
+
+\subsection{Reducibility fails to cancel residue}
+
+\begin{definition}[Reducible candidate sector]
+\label{def:reducible}
+A candidate second magnetic sector is \emph{reducible} if it is any of the following:
+\begin{enumerate}[label=(\alph*)]
+\item \emph{Relabeling shadow}: the same cycle with dimension labels permuted.
+\item \emph{Reversal shadow}: the primary cycle traversed in the opposite direction (as a description of the same physical cycle, not as a simultaneously available independent traversal).
+\item \emph{Translation shadow}: the primary cycle with a shifted origin.
+\item \emph{Phase shadow}: a copy distinguished only by vibrational phase (already in $E$).
+\item \emph{Automorphism image}: the image under any automorphism that does not introduce new traversal content.
+\end{enumerate}
+\end{definition}
+
+\begin{proposition}[Reducibility does not cancel the residue]
+\label{prop:not-reducible}
+No reducible operation (a)--(e) annihilates the traversal record of the primary cycle.
+\end{proposition}
+
+\begin{proof}
+\begin{enumerate}[label=(\alph*)]
+\item \emph{Relabeling}: permutes coordinates but does not change the traversal direction or its record. $[g]$ is unchanged.
+\item \emph{Reversal as description}: reversing the description of the primary cycle changes $[g]$ to $-[g]$. But this is a re-description of the \emph{same} sector, not a simultaneously available second traversal. The system cannot carry both $[g]$ and $-[g]$ in a single sector---it must be in one orientation or the other. Cancellation requires a second degree of freedom that simultaneously carries $-[g]$ while the primary carries $+[g]$.
+\item \emph{Translation}: shifts origin, does not change traversal record.
+\item \emph{Phase shadow}: the vibrational phase label (already accounted for in $E$) adds no rotational traversal content.
+\item \emph{Automorphism}: maps the cycle to an equivalent cycle with the same traversal class. $[g]$ is preserved or conjugated, not cancelled.
+\end{enumerate}
+Since no reducible operation cancels $[g]$, a genuinely independent sector is required.
+\end{proof}
+
+\subsection{The independence theorem}
+
+\begin{theorem}[Independent conjugate magnetic sector]
+\label{thm:second-magnetic}
+Admissible restoration closure under the shared datum requires a second compact cyclic degree of freedom, independent of the primary magnetic cycle, carrying traversal record $-[g]$ to cancel the primary's residue.
+\end{theorem}
+
+\begin{proof}
+By Proposition~\ref{prop:nontrivial-residue}, a single primary cycle has nontrivial traversal record $[g] = +1$. By Proposition~\ref{prop:zero-residue}, datum restoration requires $\sum [g_i] = 0$. By Proposition~\ref{prop:not-reducible}, no reducible operation on the primary sector achieves this cancellation. Therefore a second, genuinely independent compact cyclic sector is required, carrying traversal record $-[g]$.
+\end{proof}
+
+\begin{corollary}[Canonical form of the conjugate sector]
+\label{cor:second-Z4}
+The independent conjugate magnetic sector is isomorphic to $\mathbb{Z}/4\mathbb{Z}$.
+\end{corollary}
+
+\begin{proof}
+The conjugate sector must cancel the primary's traversal record while itself being a compact rotational closure on the same dimension pair (the only available rotational dimensions). By Theorem~\ref{thm:primary-magnetic}, any such closure is canonically $\mathbb{Z}/4\mathbb{Z}$. The two sectors are distinguished by their traversal records: the primary carries $+[g]$, the conjugate carries $-[g]$.
+\end{proof}
+
+\begin{remark}[What the two sectors represent]
+\label{rem:independence-meaning}
+The first $\mathbb{Z}/4\mathbb{Z}$ closes the state; the second closes the restoration residue. Together they provide full datum restoration. In Larson's notation, these become the two magnetic displacement numbers $a$ and $b$. The product $ab$ is structurally meaningful because it involves both sectors simultaneously: $a$ from the primary traversal record and $b$ from the conjugate. A single $\mathbb{Z}/4$ plus a label cannot produce an independently variable two-factor product.
+\end{remark}
+
+\subsection{What has been earned}
+
+\begin{enumerate}[label=(\roman*)]
+\item \emph{Formal restoration residue}: the traversal record $[g] \in \mathbb{Z}$ distinguishes state closure from restoration closure (Definitions~\ref{def:state-closure}--\ref{def:traversal-record}).
+\item \emph{Nontriviality}: a single primary 4-cycle is state-closed but carries $[g] = +1 \neq 0$ (Proposition~\ref{prop:nontrivial-residue}).
+\item \emph{Datum restoration requires cancellation}: $\sum [g_i] = 0$ (Proposition~\ref{prop:zero-residue}).
+\item \emph{Reducibility fails}: no shadow or automorphism of the primary sector cancels the residue (Proposition~\ref{prop:not-reducible}).
+\item \emph{Independent conjugate sector}: a second $\mathbb{Z}/4\mathbb{Z}$ is required (Theorem~\ref{thm:second-magnetic}).
+\end{enumerate}
+
+The proof-strength caveat is localized at Proposition~\ref{prop:zero-residue}: the claim that the shared datum sees the traversal record, not merely the endpoint state. This is the single admissibility principle on which the second sector depends. If the reader accepts it, the rest follows by formal argument. If the reader regards it as an extension beyond P5, the rest of the paper's results are conditional on this principle.
+
+% ====================================================================
+\section{Canonical Compact Fiber Theorem}
+\label{sec:fiber-theorem}
+% ====================================================================
+
+We now assemble the results of \S\S\ref{sec:primary-magnetic}--\ref{sec:second-magnetic}.
+
+\begin{theorem}[Canonical compact fiber]
+\label{thm:compact-fiber}
+The minimal compact admissibility structure compatible with P1--P5, P5$'$, and A5 is
+\[
+F \;\cong\; \mathbb{Z}/4\mathbb{Z} \times \mathbb{Z}/4\mathbb{Z} \times \mathbb{Z}/8\mathbb{Z},
+\]
+with total capacity $|F| = 4 \times 4 \times 8 = 128$.
+\end{theorem}
+
+\begin{proof}
+The three sectors are:
+\begin{enumerate}[label=(\roman*)]
+\item \emph{Primary magnetic}: $\mathbb{Z}/4\mathbb{Z}$ (Theorem~\ref{thm:primary-magnetic}).
+\item \emph{Conjugate magnetic}: $\mathbb{Z}/4\mathbb{Z}$, independent of the primary (Theorem~\ref{thm:second-magnetic}, Corollary~\ref{cor:second-Z4}).
+\item \emph{Electric}: $\mathbb{Z}/8\mathbb{Z}$, carrying a degree-2 cover of the primary magnetic cycle (Theorem~\ref{thm:electric-connected}, Theorem~\ref{thm:covering}).
+\end{enumerate}
+
+The three sectors are combined as a direct product because:
+\begin{itemize}
+\item the two magnetic sectors are independently restorable (Theorem~\ref{thm:second-magnetic}),
+\item the electric sector is coupled to the primary magnetic sector through the covering map but carries its own cyclic structure (Theorem~\ref{thm:electric-connected}),
+\item no additional compact sector is required beyond these three (the three scalar dimensions are fully accounted for: two rotational, one vibrational, with the vibrational visible through the shared datum).
+\end{itemize}
+
+The product is $\mathbb{Z}/4\mathbb{Z} \times \mathbb{Z}/4\mathbb{Z} \times \mathbb{Z}/8\mathbb{Z}$ with capacity $4 \times 4 \times 8 = 128$.
+\end{proof}
+
+\begin{remark}[What ``canonical'' means]
+\label{rem:canonical-fiber}
+The fiber $F$ is canonical up to the equivalences of Definition~\ref{def:equivalences}: relabeling the dimension indices, reversing cycle directions, translating cycle origins, and shifting vibrational phase origins. Any two realizations of the admissibility structure related by these operations are isomorphic. The claim is that $F$ is the \emph{unique} minimal compact structure, not merely one convenient encoding.
+\end{remark}
+
+\begin{remark}[Conditionality]
+\label{rem:conditionality}
+The canonical compact fiber theorem is unconditional relative to P1--P5, P5$'$, and A5. Relative to Larson's base postulates alone (P1--P5, A5), the theorem is conditional on the datum-neutrality principle P5$'$: without P5$'$, the second magnetic sector is not forced and the fiber reduces to $\mathbb{Z}/4 \times \mathbb{Z}/8$ (capacity~32). The primary magnetic cycle, electric sector, and covering map are unconditional---they hold from P1--P5 and A5 without P5$'$.
+\end{remark}
+
+\begin{remark}[Regime of validity]
+\label{rem:regime}
+The compact fiber $F$ is the canonical admissibility structure of the stable local regime: the regime in which persistent three-dimensional rotational closure (matter-like combinations) is available. In Larson's deductive sequence \cite{Larson1986}, this regime is reached only after simpler structures---the natural progression, simple harmonic motion, and radiation---are already established. The present paper does not claim that radiation or sub-atomic particles must instantiate the full compact structure in the same way as stable atoms. Companion work will address how earlier or lower-dimensional regimes relate to, project into, or fail to realize the stable local compact structure derived here.
+\end{remark}
+
+\subsection{What has been earned}
+
+\begin{enumerate}[label=(\roman*)]
+\item The compact fiber $F \cong \mathbb{Z}/4 \times \mathbb{Z}/4 \times \mathbb{Z}/8$ with $|F| = 128$.
+\item The product structure: two independent magnetic sectors and one covered electric sector.
+\item The covering map $\pi: \mathbb{Z}/8 \to \mathbb{Z}/4$ with degree 2.
+\end{enumerate}
+
+\begin{figure}[ht]
+\centering
+\begin{tikzpicture}[>=stealth, thick, scale=0.95,
+  mnode/.style={draw,circle,inner sep=1.5pt,fill=white,font=\footnotesize},
+  enode/.style={draw,circle,inner sep=1.5pt,fill=white,font=\footnotesize}]
+
+% --- Primary magnetic cycle (left) ---
+\node[font=\footnotesize\bfseries] at (-4.5, 2.8) {Primary magnetic};
+\node[font=\footnotesize] at (-4.5, 2.4) {$\mathbb{Z}/4\mathbb{Z}$};
+
+\node[mnode] (m0) at (-5.5, 1.2) {$0$};
+\node[mnode] (m1) at (-3.5, 1.2) {$1$};
+\node[mnode] (m2) at (-3.5, -0.5) {$2$};
+\node[mnode] (m3) at (-5.5, -0.5) {$3$};
+
+\draw[->] (m0) -- (m1);
+\draw[->] (m1) -- (m2);
+\draw[->] (m2) -- (m3);
+\draw[->] (m3) -- (m0);
+
+\node[font=\footnotesize,gray] at (-4.5, -1.2) {$g^4 = e$, \; $[g] = +1$};
+
+% --- Electric 8-cycle (center) ---
+% Block-orbit representative (Theorem 7.10):
+%   (0,+) -> (0,-) -> (1,-) -> (2,-) -> (3,-) -> (3,+) -> (2,+) -> (1,+) -> (0,+)
+% Layout: + phase on top arc, - phase on bottom arc
+
+\node[font=\footnotesize\bfseries] at (1.5, 2.8) {Electric sector};
+\node[font=\footnotesize] at (1.5, 2.4) {$\mathbb{Z}/8\mathbb{Z}$};
+
+% Place nodes in an octagon; order matches block-orbit traversal
+% Positions chosen so + phase is top, - phase is bottom
+\node[enode] (e0p) at ({1.5 + 1.6*cos(135)}, {0.35 + 1.6*sin(135)}) {$0^+$};
+\node[enode] (e0m) at ({1.5 + 1.6*cos(180)}, {0.35 + 1.6*sin(180)}) {$0^-$};
+\node[enode] (e1m) at ({1.5 + 1.6*cos(225)}, {0.35 + 1.6*sin(225)}) {$1^-$};
+\node[enode] (e2m) at ({1.5 + 1.6*cos(270)}, {0.35 + 1.6*sin(270)}) {$2^-$};
+\node[enode] (e3m) at ({1.5 + 1.6*cos(315)}, {0.35 + 1.6*sin(315)}) {$3^-$};
+\node[enode] (e3p) at ({1.5 + 1.6*cos(0)},   {0.35 + 1.6*sin(0)})   {$3^+$};
+\node[enode] (e2p) at ({1.5 + 1.6*cos(45)},  {0.35 + 1.6*sin(45)})  {$2^+$};
+\node[enode] (e1p) at ({1.5 + 1.6*cos(90)},  {0.35 + 1.6*sin(90)})  {$1^+$};
+
+% Block-orbit edges: phase, mag, mag, mag, phase, mag, mag, mag
+\draw[->,dashed] (e0p) -- node[left,font=\tiny,gray] {$\phi$} (e0m);  % phase step
+\draw[->] (e0m) -- (e1m);  % mag
+\draw[->] (e1m) -- (e2m);  % mag
+\draw[->] (e2m) -- (e3m);  % mag
+\draw[->,dashed] (e3m) -- node[right,font=\tiny,gray] {$\phi$} (e3p); % phase step
+\draw[->] (e3p) -- (e2p);  % mag (backward)
+\draw[->] (e2p) -- (e1p);  % mag (backward)
+\draw[->] (e1p) -- (e0p);  % mag (backward)
+
+% --- Covering map arrows ---
+\draw[->,dotted,gray] (e0p) to[bend left=20] node[above,font=\tiny,gray] {$\pi$} (m0);
+\draw[->,dotted,gray] (e0m) to[bend right=10] (m0);
+\draw[->,dotted,gray] (e1p) to[bend left=10] (m1);
+\draw[->,dotted,gray] (e1m) to[bend right=20] (m1);
+
+\node[font=\footnotesize,gray] at (-1.3, -1.2) {$\pi$: degree 2};
+
+% --- Conjugate magnetic cycle (right) ---
+\node[font=\footnotesize\bfseries] at (6.5, 2.8) {Conjugate magnetic};
+\node[font=\footnotesize] at (6.5, 2.4) {$\mathbb{Z}/4\mathbb{Z}$};
+
+\node[mnode] (c0) at (5.5, 1.2) {$0$};
+\node[mnode] (c1) at (7.5, 1.2) {$1$};
+\node[mnode] (c2) at (7.5, -0.5) {$2$};
+\node[mnode] (c3) at (5.5, -0.5) {$3$};
+
+\draw[<-] (c0) -- (c1);
+\draw[<-] (c1) -- (c2);
+\draw[<-] (c2) -- (c3);
+\draw[<-] (c3) -- (c0);
+
+\node[font=\footnotesize,gray] at (6.5, -1.2) {$h^4 = e$, \; $[h] = -1$};
+
+% --- Bottom summary ---
+\node[font=\footnotesize,align=center] at (1.0, -2.6) {%
+$F \cong \mathbb{Z}/4 \times \mathbb{Z}/4 \times \mathbb{Z}/8$, \quad $|F| = 128$\\[2pt]
+$[g] + [h] = 0$: restoration closed under P5$'$};
+
+\end{tikzpicture}
+\caption{The compact fiber $F$. \emph{Left}: primary magnetic 4-cycle (generator $g$, traversal record $[g] = +1$). States labeled $0$--$3$ correspond to the four sense-pairs of dimensions~1 and~2. \emph{Center}: electric 8-cycle in the canonical block-orbit traversal (Theorem~\ref{thm:electric-canonical}): phase step (dashed, labeled $\phi$), three forward magnetic steps in phase~$-$, phase step, three backward magnetic steps in phase~$+$. Dotted arrows show the degree-2 covering $\pi$: each magnetic state has two preimages. \emph{Right}: conjugate magnetic 4-cycle (generator $h = g^{-1}$, opposite orientation, $[h] = -1$). Together, $[g] + [h] = 0$: full datum restoration under P5$'$.}
+\label{fig:fiber}
+\end{figure}
+
+% Conditionality is addressed in Remark~\ref{rem:conditionality} above.
+
+% ====================================================================
+\section{Covering Channel Uniqueness}
+\label{sec:covering-uniqueness}
+% ====================================================================
+
+The covering map $\pi: E \to \mathbb{Z}/4\mathbb{Z}$ was established as a natural degree-2 projection in Theorem~\ref{thm:covering}. This section addresses the stronger question: is $\pi$ the \emph{unique} admissible cross-sector channel?
+
+\subsection{Admissible cross-sector maps}
+
+\begin{definition}[Admissible cross-sector projection]
+\label{def:admissible-projection}
+An \emph{admissible cross-sector projection} is a surjective map $\varphi: E \to \mathbb{Z}/4\mathbb{Z}$ that:
+\begin{enumerate}[label=(\alph*)]
+\item respects the shared datum (P5): states related by vibrational phase project to the same magnetic state,
+\item preserves cyclic order: if $e_1 \to e_2$ is an admissible transition in $E$, then either $\varphi(e_1) = \varphi(e_2)$ (same magnetic state, phase transition) or $\varphi(e_1) \to \varphi(e_2)$ is an admissible transition in $\mathbb{Z}/4\mathbb{Z}$,
+\item is uniform: each magnetic state has the same number of preimages.
+\end{enumerate}
+\end{definition}
+
+\begin{theorem}[Uniqueness of the admissible covering channel]
+\label{thm:covering-unique}
+The only admissible cross-sector projection $\varphi: E \to \mathbb{Z}/4\mathbb{Z}$ satisfying (a)--(c) is $\pi(m, \phi) = m$, up to relabeling and phase-origin shift.
+\end{theorem}
+
+\begin{proof}
+Condition (a) requires that $(m, +)$ and $(m, -)$ map to the same element. This forces $\varphi(m, +) = \varphi(m, -)$ for each $m$, making $\varphi$ a function of $m$ alone on the fibers. Condition (c) requires uniformity: each target has the same number of preimages. Since $|E| = 8$ and $|\mathbb{Z}/4| = 4$, each target has exactly 2 preimages. Since the fibers are already phase pairs $\{(m, +), (m, -)\}$, the 2 preimages of $\varphi(m, \cdot)$ must be exactly the phase pair at $m$. Therefore $\varphi$ maps each magnetic state to itself: $\varphi(m, \phi) = m$. Condition (b) is then automatically satisfied. Up to relabeling (permuting the target indices) and phase-origin shift, this is exactly $\pi$.
+\end{proof}
+
+\subsection{What has been earned}
+
+The covering channel $\pi$ is the unique admissible cross-sector projection from $E$ to $\mathbb{Z}/4\mathbb{Z}$, under the three conditions of Definition~\ref{def:admissible-projection}. This promotes $\pi$ from ``a natural candidate'' to ``the only admissible choice.''
+
+% ====================================================================
+\section{Faithful Representation of the Displacement Algebra}
+\label{sec:displacement}
+% ====================================================================
+
+Larson's displacement triple $(a, b, c)$ \cite{Larson1979,Larson1982} specifies an atom's rotational structure: $a$ and $b$ are the magnetic displacement numbers, and $c$ is the electric displacement number. This section establishes that the fiber $F$ provides a canonical coordinate system for the displacement algebra, satisfying all four criteria of Remark~\ref{rem:faithful-criterion}: sector type, admissible composition, sign/phase structure, and closure/restoration distinctions.
+
+\subsection{Coordinate assignment (sector type)}
+
+\begin{theorem}[Canonical displacement coordinates]
+\label{thm:displacement-coords}
+The two magnetic coordinates of $F$ canonically represent Larson's $a$ and $b$, and the electric coordinate canonically represents $c$:
+\begin{enumerate}[label=(\roman*)]
+\item $a \in \{1, 2, 3, 4\}$ is the position in the primary magnetic cycle $\mathbb{Z}/4\mathbb{Z}$.
+\item $b \in \{1, 2, 3, 4\}$ is the position in the conjugate magnetic cycle $\mathbb{Z}/4\mathbb{Z}$.
+\item $c \in \{1, \ldots, 8\}$ (or the negative-displacement convention $c \in \{-7, \ldots, -1, 1, \ldots, 8\}$) is the position in the electric cycle $\mathbb{Z}/8\mathbb{Z}$.
+\end{enumerate}
+The assignment preserves sector type: magnetic coordinates map to magnetic sectors, the electric coordinate maps to the electric sector, and no cross-assignment is admissible.
+\end{theorem}
+
+\begin{proof}
+The fiber $F = \mathbb{Z}/4 \times \mathbb{Z}/4 \times \mathbb{Z}/8$ has exactly three cyclic coordinates, one per sector. The two magnetic sectors are independent (Theorem~\ref{thm:second-magnetic}), carry the same canonical form $\mathbb{Z}/4\mathbb{Z}$ (Corollary~\ref{cor:second-Z4}), and are distinguished by their traversal records ($[g] = +1$ vs.\ $[h] = -1$). Larson's $a$ and $b$ are likewise two independent magnetic displacement numbers with identical internal structure. The electric sector is a single cycle of order~8 with a degree-2 covering of the primary magnetic cycle (Theorem~\ref{thm:covering}). Larson's $c$ is a single electric displacement with twice the period of the magnetic displacements. No cross-assignment (e.g., mapping $a$ to the electric sector) is consistent with these structural constraints: the periods, independence relations, and covering structure uniquely determine which fiber coordinate represents which displacement number.
+\end{proof}
+
+\subsection{Admissible composition}
+
+\begin{proposition}[Composition preserved]
+\label{prop:composition}
+Displacements combine by addition within each cyclic sector, modulo the sector capacity. This reproduces the additive composition rules of Larson's displacement algebra.
+\end{proposition}
+
+\begin{proof}
+The group operation in $\mathbb{Z}/N\mathbb{Z}$ is addition modulo~$N$. Two displacements $a_1, a_2$ in the primary magnetic sector combine as $a_1 + a_2 \pmod{4}$; likewise for $b$ in the conjugate sector and $c$ in the electric sector. This is precisely Larson's rule: displacements within a sector add, and the sum wraps around at the sector capacity. The cross-sector product $ab$ is well-defined as the product of two independent cyclic coordinates in $\mathbb{Z}/4 \times \mathbb{Z}/4$; its structural role in cross-sector relations is inherited from the covering map $\pi$, which connects the electric sector to the primary magnetic sector while the conjugate sector provides the independent factor.
+\end{proof}
+
+\subsection{Sign and phase structure}
+
+\begin{proposition}[Sign structure preserved]
+\label{prop:sign}
+The first half of each cycle ($1, \ldots, N/2$) corresponds to positive displacement; the second half ($N/2+1, \ldots, N$) corresponds to negative displacement. This reproduces Larson's sign convention.
+\end{proposition}
+
+\begin{proof}
+Each cycle has two senses (P2), and the half-cycle boundary is the midpoint of the cyclic group. In $\mathbb{Z}/N\mathbb{Z}$, the elements $1, \ldots, N/2$ are reached by forward steps from the datum; the elements $N/2+1, \ldots, N-1$ are equivalently reached by $1, \ldots, N/2-1$ backward steps. Forward corresponds to positive displacement (outward from datum); backward corresponds to negative displacement (inward, or equivalently, measured from the opposite end of the cycle). This reproduces Larson's convention that negative electric displacement counts from the noble-gas end. For example, $c = -3$ in Larson's notation corresponds to position $8 - 3 = 5$ in $\mathbb{Z}/8\mathbb{Z}$: three steps before cycle completion, measured backward.
+\end{proof}
+
+\begin{proposition}[Phase structure preserved]
+\label{prop:phase}
+The two vibrational phases $(+, -)$ in the electric sector correspond to the two sheets of the degree-2 covering. Phase exchange is the kernel element of $\pi$.
+\end{proposition}
+
+\begin{proof}
+The covering map $\pi: E \to \mathbb{Z}/4\mathbb{Z}$ has kernel $\{0, 4\} \cong \mathbb{Z}/2\mathbb{Z}$ (Theorem~\ref{thm:covering}). The kernel element maps $(m, +) \mapsto (m, -)$: it exchanges vibrational phase while preserving magnetic position. This is the phase-exchange operation. The two sheets of the cover---the $+$ sheet and the $-$ sheet---are the two cosets of the kernel, corresponding to the two vibrational phases.
+\end{proof}
+
+\subsection{Closure and restoration distinctions}
+
+\begin{proposition}[Closure/restoration preserved]
+\label{prop:closure-restoration}
+A displacement that reaches the cycle capacity returns to the datum (closure). Full restoration requires vanishing of all admissible invariants including the traversal record (P5$'$). These distinctions are preserved by the fiber representation.
+\end{proposition}
+
+\begin{proof}
+In $\mathbb{Z}/N\mathbb{Z}$, the element $N \equiv 0$ is the datum. A displacement sequence that sums to $0 \pmod{N}$ is state-closed. This reproduces Larson's shell-closure rule: an atom whose displacement reaches the sector capacity has completed a full shell. Restoration closure additionally requires vanishing traversal record (Proposition~\ref{prop:zero-residue}), which is tracked by the realized-closure structure (Definition~\ref{def:realized-closure}). The fiber coordinates carry both the displacement value (state) and the generator choice (orientation), so both closure and restoration are represented.
+\end{proof}
+
+\subsection{What has been earned}
+
+The displacement triple $(a, b, c)$ is not fitted onto the fiber post hoc. It is the natural coordinate system of $F$, satisfying all four faithful-representation criteria of Remark~\ref{rem:faithful-criterion}:
+\begin{enumerate}[label=(\roman*)]
+\item sector type preserved (Theorem~\ref{thm:displacement-coords}),
+\item admissible composition preserved (Proposition~\ref{prop:composition}),
+\item sign/phase structure preserved (Propositions~\ref{prop:sign} and~\ref{prop:phase}),
+\item closure/restoration distinctions preserved (Proposition~\ref{prop:closure-restoration}).
+\end{enumerate}
+
+% ====================================================================
+\section{Normalized Transport and Readout Classification}
+\label{sec:transport}
+% ====================================================================
+
+The compact fiber determines the state space. This section derives the first structural consequences: the transport metric (how observables weight each position in a cycle) and the readout classification (how many primitive types of observable projection exist).
+
+\subsection{Normalized transport}
+
+\begin{theorem}[Normalized transport on compact cyclic sectors]
+\label{thm:transport}
+On a cyclic sector $\mathbb{Z}/N\mathbb{Z}$, translation invariance and full-cycle normalization uniquely determine the per-step transport weight as $1/N$.
+\end{theorem}
+
+\begin{proof}
+Let $w(k)$ be the weight assigned to position $k \in \mathbb{Z}/N\mathbb{Z}$. Translation invariance requires $w(k) = w(k')$ for all $k, k'$ (the weight depends only on the step, not the position). Full-cycle normalization requires $\sum_{k=0}^{N-1} w(k) = 1$. Together: $N \cdot w = 1$, hence $w = 1/N$.
+\end{proof}
+
+\subsection{Readout classification}
+
+An atomic observable is a projection that reads a displacement value from the fiber. Different types of projection access different parts of the fiber structure.
+
+\begin{theorem}[Readout classification]
+\label{thm:readout}
+The admissible first-level readout classes on $F$ are exactly three:
+\begin{enumerate}[label=(\roman*)]
+\item \emph{Self-sector readout}: the projection accesses positions within a single cyclic sector. The observable weight is the complementary fraction: $(N - e)/N$ for $e$ occupied positions in a sector of capacity $N$.
+\item \emph{Cross-sector readout}: the projection accesses positions in a different sector from the one being displaced. The observable weight is $e'/N'$ where $e'$ is the displacement in the cross sector.
+\item \emph{Cover-to-base readout}: the projection uses the covering map $\pi$ to translate between the electric and magnetic sectors. The weight includes a resolution correction of $1/(N_m \cdot N_e)$ from the covering degree and sector capacities.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+The fiber $F = \mathbb{Z}/4 \times \mathbb{Z}/4 \times \mathbb{Z}/8$ has three sectors. A first-level readout projects onto one sector coordinate. The three types correspond to:
+\begin{enumerate}[label=(\roman*)]
+\item same sector as the displacement being measured (self),
+\item a different magnetic sector (cross),
+\item translation between the electric and magnetic sectors via $\pi$ (cover-to-base).
+\end{enumerate}
+
+That these are the only three types follows from the structure of $F$: the only sectors are the two magnetic $\mathbb{Z}/4$'s and the electric $\mathbb{Z}/8$. A readout either stays in the same sector (type~i), crosses between the two magnetic sectors (type~ii), or crosses between the electric and a magnetic sector via $\pi$ (type~iii). There is no fourth option because $F$ has exactly three sectors and the covering map is the only inter-type connection.
+\end{proof}
+
+\begin{corollary}[No fourth readout class]
+\label{cor:no-fourth}
+There is no additional primitive first-level readout class compatible with the admissibility structure of $F$.
+\end{corollary}
+
+\begin{proof}
+The proof of Theorem~\ref{thm:readout} enumerates all sector combinations. The three sectors and one covering map exhaust the inter-sector relations. Any proposed fourth class would require either a fourth sector (excluded by the compact fiber theorem) or a second inter-sector map (excluded by the covering uniqueness theorem).
+\end{proof}
+
+\subsection{What has been earned}
+
+The transport metric ($1/N$ per step) and the three-class readout structure are structural consequences of the compact fiber, not additional postulates. They are the starting point for atomic observable calculations in the companion paper.
+
+% ====================================================================
+\section{Conclusion}
+\label{sec:conclusion}
+% ====================================================================
+
+This paper establishes that the canonical compact admissibility structure for discrete scalar motion, under postulates P1--P5, axiom A5, and the datum-neutrality principle P5$'$, is the fiber
+\[
+F \;\cong\; \mathbb{Z}/4\mathbb{Z} \times \mathbb{Z}/4\mathbb{Z} \times \mathbb{Z}/8\mathbb{Z}, \qquad |F| = 128.
+\]
+The construction proceeds through ten theorems and supporting propositions: primitive admissibility constraints yield a $2+1$ decomposition; primitive rotational adjacency forces a canonical primary magnetic 4-cycle; connected compactness and covering compatibility select a unique electric 8-cycle from a finite enumeration; datum neutrality (P5$'$) forces an independent conjugate magnetic 4-cycle via traversal-residue cancellation; and the covering channel and displacement representation are proved unique under explicitly stated admissibility conditions.
+
+The conditional structure is explicit. Results~1--6 (the primary magnetic cycle, electric sector, and covering map) hold unconditionally from P1--P5 and A5. Results~7--11 (the second magnetic sector, the full fiber, faithful representation, transport, and readout classification) additionally require P5$'$. Without P5$'$, the theory does not force the second magnetic sector and the admissibility structure reduces to $\mathbb{Z}/4 \times \mathbb{Z}/8$ with capacity~32.
+
+The single open foundational question is whether P5$'$ can be derived from P1--P5 or is an irreducible additional principle. Either resolution would sharpen the program's foundational status.
+
+The compact fiber, covering map, transport metric, readout classification, and faithful displacement representation established here provide the structural foundations for companion papers on atomic observables and effective quantum structure. The result is best understood as a foundational local admissibility theorem for later atomic and effective-quantum development, rather than as a claim that all scalar-motion regimes are governed by the same full compact structure. Companion work will address how earlier or lower-dimensional regimes---including radiation and sub-atomic particles---relate to, project into, or differ from the stable local compact structure derived here.
+
+\begin{thebibliography}{9}
+
+\bibitem{Larson1979}
+D.~B. Larson,
+\emph{Nothing But Motion},
+North Pacific Publishers, Portland, OR, 1979.
+The first volume of the revised Reciprocal System presentation; contains the fundamental postulates and the derivation of sub-atomic particles and the periodic table from scalar motion.
+
+\bibitem{Larson1982}
+D.~B. Larson,
+\emph{Basic Properties of Matter},
+North Pacific Publishers, Portland, OR, 1988.
+The second volume; derives atomic and molecular properties including inter-atomic distances, compressibility, and the displacement algebra.
+
+\bibitem{Larson1984}
+D.~B. Larson,
+\emph{The Universe of Motion},
+North Pacific Publishers, Portland, OR, 1984.
+The third volume; extends the framework to astronomical phenomena.
+
+\bibitem{Larson1986}
+D.~B. Larson,
+``Outline of the deductive development of the theory of the universe of motion,''
+Eleventh Annual ISUS Conference, New York, 1986.
+A condensed step-by-step deductive outline of the Reciprocal System, from postulates through radiation, matter, gravitation, and the periodic table.
+
+\end{thebibliography}
+
+\end{document}
