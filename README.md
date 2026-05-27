@@ -120,6 +120,10 @@ Release: Published on Zenodo (versioned)
 - Version v1 DOI: https://doi.org/10.5281/zenodo.19423877
 - All versions DOI: https://doi.org/10.5281/zenodo.19423876
 
+P5′ Reduction Note:
+- Version v1 DOI: https://doi.org/10.5281/zenodo.20404588
+- All versions DOI: https://doi.org/10.5281/zenodo.20404587
+
 ---
 
 ## Citation
@@ -132,6 +136,10 @@ Recommended citation (v1, pending DOI assignment):
 A. R. Wells (2026).  
 *The Compact Fiber as the Canonical Admissibility Structure for Discrete Scalar Motion: A Necessity Result for the Reciprocal System* (v1).  
 Zenodo. 10.5281/zenodo.19423877
+
+A. R. Wells (2026).
+*Reduction of Datum-Neutrality to Discrete Motion and Shared Datum in the Compact Fiber*.
+Zenodo. 10.5281/zenodo.20404588
 
 For citation independent of version, use the all-versions DOI once assigned.
 

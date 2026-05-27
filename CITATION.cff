@@ -17,4 +17,13 @@ preferred-citation:
   year: 2026
   publisher: Zenodo
   doi: 10.5281/zenodo.19423877
+references:
+  - type: article
+    authors:
+      - family-names: Wells
+        given-names: A. R.
+    title: "Reduction of Datum-Neutrality to Discrete Motion and Shared Datum in the Compact Fiber"
+    year: 2026
+    publisher: Zenodo
+    doi: 10.5281/zenodo.20404588
   
